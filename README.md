@@ -1,6 +1,6 @@
 # The Last Roadster
 
-**▶ Play in your browser: https://walkingshadow911.github.io/roadster-beyond-earth/**
+**▶ Play in your browser: https://sakshi-911.github.io/roadster-beyond-earth/**
 (about 100 MB, so the first load takes a moment; works best in Chrome on a computer)
 
 A 2D physics driving game made in Godot 4. Earth is dying, and you drive the last Roadster across ten story chapters to a wormhole, then on to the Moon, Mars and Adrian, each with its own gravity and air.
